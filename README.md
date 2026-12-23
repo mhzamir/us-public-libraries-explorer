@@ -4,7 +4,7 @@ An interactive data-science app for exploring America's public libraries —
 visits, circulation, Wi-Fi sessions, programs, attendance, and funding —
 built with **Python, Streamlit, pandas, and Plotly**.
 
-**Live app:** _(added after deployment)_
+**Live app:** https://us-public-libraries-explorer.streamlit.app/
 
 ## What it does
 
